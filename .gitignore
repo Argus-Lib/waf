@@ -1,6 +1,12 @@
 node_modules/
 dist/
+build/
+target/
 *.log
 .env
 .DS_Store
 coverage/
+__pycache__/
+*.class
+zig-out/
+.zig-cache/

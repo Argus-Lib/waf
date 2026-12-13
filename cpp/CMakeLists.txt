@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(argus_waf LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(argus_waf STATIC src/waf.cpp)
+target_include_directories(argus_waf PUBLIC include)
+add_executable(waf_conformance conformance.cpp)
+target_link_libraries(waf_conformance PRIVATE argus_waf)
