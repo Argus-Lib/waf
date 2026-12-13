@@ -1,6 +1,6 @@
 # waf — Web Application Firewall
 
-> Part of the [Argus](../README.md) security family.
+> Part of the [Argus](https://github.com/Argus-Lib) security family.
 
 Inspects query strings, bodies, headers, cookies, and paths for OWASP-style
 attack patterns (SQLi, XSS, path traversal, RCE, SSRF, CRLF) and blocks by
@@ -52,7 +52,7 @@ Verified ports: **Node · Python · Go · Rust · PHP · Ruby · C++**. Each mus
 - Not a substitute for safe coding (parameterized SQL, output encoding, path allow-lists).
 - Regex heuristics have false positives/negatives — tune per app.
 - Multipart file **bytes** aren't inspected (field values only); use a dedicated upload scanner.
-- One layer — pair with [`rate-limit`](../rate-limit/), [`captcha`](../captcha/), input validation.
+- One layer — pair with [`rate-limit`](https://github.com/Argus-Lib/rate-limit/), [`captcha`](https://github.com/Argus-Lib/captcha/), input validation.
 
 ## License
 
