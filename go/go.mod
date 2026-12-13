@@ -1,3 +1,3 @@
-module github.com/argus-captcha/argus/waf/go
+module github.com/Argus-Lib/argus/waf/go
 
 go 1.21
