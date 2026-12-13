@@ -25,5 +25,23 @@
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
-  }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Argus-Lib/waf.git"
+  },
+  "homepage": "https://github.com/Argus-Lib/waf#readme",
+  "bugs": {
+    "url": "https://github.com/Argus-Lib/waf/issues"
+  },
+  "keywords": [
+    "argus",
+    "security",
+    "captcha",
+    "defense"
+  ],
+  "author": "Argus-Lib contributors"
 }
